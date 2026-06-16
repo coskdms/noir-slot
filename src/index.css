@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    background-color: #0a0a0f;
+    color: #e8e8ef;
+    font-family: 'Pretendard', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .text-glow-red {
+    text-shadow: 0 0 8px #ff2e63, 0 0 20px #ff2e6388;
+  }
+  .text-glow-gold {
+    text-shadow: 0 0 8px #ffd700, 0 0 20px #ffd70088;
+  }
+  .text-glow-cyan {
+    text-shadow: 0 0 8px #00e5ff, 0 0 20px #00e5ff88;
+  }
+}
